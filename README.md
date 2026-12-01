@@ -1,35 +1,10 @@
-# Michael
+Hi
 
-I build web apps, API integrations, and automation tools. Based in Jakarta, Indonesia.
+I do a lot of experiments. Writing code (and my skill issue) isn't the bottleneck anymore, so now I'm figuring out the rest of the iceberg.
 
-Open to paid freelance projects and agency collaborations. I work with TypeScript, React, Next.js, SvelteKit, and Convex.
-
-## Selected projects
-
-These are personal projects with code or an app you can explore.
-
-### [Antre](https://github.com/Mona-kecil/antre)
-
-A publishing console for Threads and LinkedIn with OAuth connections, draft review, scheduling, and MCP tools for AI agents.
-
-SvelteKit, TypeScript, and Convex. The repository includes setup instructions and workflow details.
-
-### [Fud](https://fud-beta.vercel.app)
-
-An expense tracker that turns bank emails into transactions and a monthly record of money in and money out. It builds on my earlier finance-tracker work in Bud.
-
-The app requires Google sign-in. Source code is private.
-
-### [Site of Interest](https://github.com/Mona-kecil/site-of-interest)
-
-A stock research dashboard with screening, ownership networks, and measurements traced to their source data. It uses a stored research snapshot.
-
-React, TypeScript, and Convex. [Explore the demo](https://site-of-interest.vercel.app).
-
-## Work with me
-
-I can help with dashboards, frontend features, API integrations, and internal tools. Send me the workflow you need to build or the problem you need to fix.
-
-[Contact me on LinkedIn](https://www.linkedin.com/in/mona-kecil/)
-
-I'm studying Computer Science at BINUS University, with graduation expected in 2027.
+Some of them:
+- There's no rule governing how a web should look, so I built mine as a 3D island. [Visit Monosodiums](https://monosodiums.com)
+- I always wanted to try building my own money tracker app. Turns out UI/UX is a real challenge to deal with. [Visit Fud](https://fud.monosodiums.com)
+- What if users don't have to open your app to use it? They just use their agent, and the app becomes an external system layer. [Visit Antre](https://antre.monosodiums.com)
+- What if your database is a pile of files and a cron job? OLTP → OLAP, 94% smaller. [Visit Vibe-IDX](https://idx.monosodiums.com)
+- Good text-to-speech is also a basic human right. Inspired by [Ryan Vogel's tweet](https://x.com/ryanvogel/status/2123928273038254246). Fun fact: `berang` means angry in Indonesian. That's how I feel when I see my currency next to Speechify's pricing. `berang-berang` means otter, hence the mascot. [Visit Berang](https://berang.monosodiums.com)
